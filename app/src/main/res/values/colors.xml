@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="my_button_text">#FFFFFF</color>
+    <color name="my_button_background_start">#fa6200</color>
+    <color name="my_button_background_end">#e70904</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gray">#f1f1f1</color>
+    <color name="dark_gray">#807D7D</color>
+    <color name="black">#000000</color>
+
+</resources>

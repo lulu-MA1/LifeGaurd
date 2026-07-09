@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">LifeGaurd</string>
+    <string name="default_web_client_id">461972354127-dhjdreccr7rtr27l8m6n5b6u69u4l7k7.apps.googleusercontent.com</string>
+    <string name="navigation_drawer_open">Open Navigation Drawer</string>
+    <string name="navigation_drawer_close">Close Navigation Drawer</string>
+    <string name="about_content">Lifeguard is a 2024 graduation project from the Information Technology department at Al-Imam Mohammad Ibn Saud Islamic University.</string>
+    <string name="about_text1">Designed as a comprehensive safety system, Lifeguard aims to prevent children from drowning in swimming pools.</string>
+    <string name="about_text2">By utilizing advanced technology, we provide real-time monitoring and alerts, ensuring that pool areas remain safe for children at all times.</string>
+    <string name="about_us">About US</string>
+    <string name="back">Back</string>
+    <string name="faq">FAQ</string>
+    <string name="contact_us">Contact Us</string>
+    <string name="edit_height_limit">EDIT HEIGHT LIMIT</string>
+    <string name="child_height_limit">Child Height Limit</string>
+    <string-array name="user_type_array">
+        <item>Parent</item>
+        <item>Caregiver</item>
+    </string-array>
+</resources>

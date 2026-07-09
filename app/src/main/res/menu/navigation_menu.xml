@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><!-- res/menu/bottom_nav_menu.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_about_us"
+        android:icon="@drawable/baseline_info_24"
+        android:title="About Us" />
+
+    <item
+        android:id="@+id/nav_contact_us"
+        android:icon="@drawable/baseline_contact_phone_24"
+        android:title="Contact Us" />
+    <item
+        android:id="@+id/nav_faqs"
+        android:icon="@drawable/baseline_question_answer_24"
+        android:title="FAQs" />
+
+</menu>
